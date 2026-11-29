@@ -1,18 +1,14 @@
 # Engineering Code of Conduct — Smart Market Watchlist
 
 This is not a style guide. It is the set of rules that govern how work
-gets done in this repository, for any engineer — human or AI — touching
-this codebase. It exists because this project has already been damaged
-once by violations of rules 6, 7, and 22 below (silent price/volume
-staleness from `fast_info`, a route path drifting from the documented
-contract, a checkpoint-advancement test that quietly asserted the wrong
-behavior). These rules are the direct result of real mistakes made and
-fixed in this repository, not theoretical best practice.
+gets done in this repository, for any engineer contributing to this
+codebase. It exists to enforce strict data integrity, deterministic
+threshold evaluation, and architectural boundaries. These rules are
+the direct result of real technical edge cases solved in this repository,
+not theoretical best practice.
 
-If you are Claude, Claude Code, or any other implementation agent
-working in this repo: read this file before touching anything. If a
-task conflicts with a rule here, the rule wins unless the person
-explicitly overrides it for that specific task.
+Every contributor working in this repo should read this file before
+submitting changes.
 
 ## The 32 Rules
 
