@@ -100,6 +100,41 @@ I do not claim guaranteed real-time market data. Provider calls are bounded by a
 
 ---
 
+## Running Locally
+
+### Prerequisites
+- Python 3.10+
+- Node.js 18+
+- MongoDB (running locally on `localhost:27017` or configured via `MONGODB_URI`)
+
+### 1. Backend Setup
+```bash
+cd backend
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env
+uvicorn app.main:app --reload --port 8000
+```
+Backend API will be live at `http://localhost:8000` (Health check: `http://localhost:8000/health`).
+
+### 2. Frontend Setup
+```bash
+cd frontend
+npm install
+npm run dev
+```
+Frontend dashboard will be running at `http://localhost:5173`.
+
+### 3. Running Backend Tests
+Tests run self-contained with `mongomock` (no external database required):
+```bash
+cd backend
+pytest
+```
+
+---
+
 ## Why This Is Different
 
 A traditional watchlist answers:
